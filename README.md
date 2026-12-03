@@ -202,6 +202,7 @@ List of non-official ports of LangChain to other languages.
 - [BYO Knowledge Graph](https://github.com/prof-frink-lab/slangchain)
 - [Large Language Models Course](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) ![GitHub Repo stars](https://img.shields.io/github/stars/peremartra/Large-Language-Model-Notebooks-Course?style=social)
 - [Learn LangChain (JS)](https://github.com/iparesh18/Learn-LangChain) – A structured, example-driven LangChain JS learning repository covering prompts, chains, tools, embeddings, RAG, agents, Puppeteer scraping, and LangGraph-based multi-agent workflows.
+- [CloudGPU LangChain + OpenAI-Compatible API Notebook](https://github.com/cloudgpu-app/cloudgpu-notebooks/blob/main/cloudgpu-openai-api-langchain.ipynb): Runnable Colab notebook showing how to call DeepSeek, Kimi, GLM, and MiniMax via `langchain-openai` against an OpenAI-compatible model API endpoint (plus companion vLLM, Ollama, QLoRA, and ComfyUI GPU notebooks). ![GitHub Repo stars](https://img.shields.io/github/stars/cloudgpu-app/cloudgpu-notebooks?style=social)
 
 
 ### Videos Playlists
