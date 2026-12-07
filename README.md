@@ -147,6 +147,7 @@ List of non-official ports of LangChain to other languages.
 - [Minima](https://github.com/dmayboroda/minima): Chat with local documents, connect local environment to ChatGPT or Claude ![GitHub Repo stars](https://img.shields.io/github/stars/dmayboroda/minima?style=social)
 - [pdfmux](https://github.com/NameetP/pdfmux): PDF-to-Markdown extraction with per-page confidence scoring and self-healing fallback. Native LangChain document loader (`PdfmuxLoader`); built for RAG pipelines that can't tolerate silent extraction failures. ![GitHub Repo stars](https://img.shields.io/github/stars/NameetP/pdfmux?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Self-hostable AI workstation built with LangChain.js, LangGraph and Deep Agents; cited answers over PDFs, web pages, YouTube, Notion, Google Drive, Gmail and Slack, plus sub-agents, skills and MCP tools. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
+- [ap (Agent Primitives)](https://github.com/xgbtxy/ap): Zero-dependency pure-Rust 37-tool MCP server and CLI for coding & knowledge agents — 10-language AST symbol read/splice, SQLite FTS5 log compression, and headless CDP QA (MIT) ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/ap?style=social)
 
 ### Other / Chatbots
 
