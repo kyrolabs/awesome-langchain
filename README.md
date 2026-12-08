@@ -83,6 +83,7 @@ List of non-official ports of LangChain to other languages.
 - [UQLM](https://github.com/cvs-health/uqlm): UQLM: Uncertainty Quantification for Language Models, is a Python library for LLM hallucination detection using state-of-the-art uncertainty quantification techniques ![GitHub Repo stars](https://img.shields.io/github/stars/cvs-health/uqlm?style=social)
 - [Tenuo](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
 - [LangChain Agent Skills](https://github.com/soba-labs/langchain-agent-skills): Agent skills that teach AI coding assistants (Claude Code, Codex, Cursor) to build, test and deploy LangChain, LangGraph, LangSmith and Deep Agents projects ![GitHub Repo stars](https://img.shields.io/github/stars/soba-labs/langchain-agent-skills?style=social)
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 giving LangChain/LangGraph agents prepaid spend-only virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT risk screening with zero crypto-withdrawal endpoints ![GitHub Repo stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)
 
 ### Agents
 
