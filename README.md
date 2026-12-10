@@ -109,6 +109,7 @@ List of non-official ports of LangChain to other languages.
 - [DeerFlow](https://github.com/bytedance/deer-flow): LangGraph-based agent system with sandbox execution, persistent memory, and extensible tools. (https://img.shields.io/github/stars/bytedance/deer-flow?style=social)
 - [CUGA](https://github.com/cuga-project/cuga-agent): IBM Research's open-source agent harness built on LangGraph. Runs multi-step tasks over APIs (OpenAPI, MCP, LangChain tools) and the web, with policies and human-in-the-loop approval. ![GitHub Repo stars](https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social)
 - [Content Studio](https://github.com/langchain-ai/design-agent): LangChain's open-source design agent, built on Deep Agents. Ask it in Slack and get finished, on-brand graphics, decks, diagrams, charts and launch films back, checked against your brand on every render ![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/design-agent?style=social)
+- [Olano](https://github.com/olano-ai/olano): Open-source (MIT), self-hosted runtime for a team of AI agents, with per-agent memory, tools, channels (Telegram, Slack, WhatsApp), a scheduler, approvals and a web dashboard. Built on LangGraph and Deep Agents. ![GitHub Repo stars](https://img.shields.io/github/stars/olano-ai/olano?style=social)
 
 
 ### Templates
