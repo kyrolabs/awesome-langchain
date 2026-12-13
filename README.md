@@ -86,6 +86,7 @@ List of non-official ports of LangChain to other languages.
 
 ### Agents
 
+- [Holosol LangChain Adapter](https://github.com/staccDOTsol/holosol-adapters/tree/main/langchain): MIT-licensed LangChain toolset for pay-per-call x402 v2 RPC across Solana and 13 EVM chains with Zero-SDK `/x402/claim` plain URLs and zero API keys.
 - [Private GPT](https://github.com/zylon-ai/private-gpt): Interact privately with your documents using the power of GPT, 100% privately, no data leaks ![GitHub Repo stars](https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social)
 - [Colossal-AI](https://github.com/hpcaitech/ColossalAI): LLM training and inference system whose ColossalChat application implements LLM with RLHF ![GitHub Repo stars](https://img.shields.io/github/stars/hpcaitech/ColossalAI?style=social)
 - [CrewAI](https://github.com/crewAIInc/crewAI): Cutting-edge framework for orchestrating role-playing, autonomous AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=social)
