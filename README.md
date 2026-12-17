@@ -147,6 +147,7 @@ List of non-official ports of LangChain to other languages.
 - [Minima](https://github.com/dmayboroda/minima): Chat with local documents, connect local environment to ChatGPT or Claude ![GitHub Repo stars](https://img.shields.io/github/stars/dmayboroda/minima?style=social)
 - [pdfmux](https://github.com/NameetP/pdfmux): PDF-to-Markdown extraction with per-page confidence scoring and self-healing fallback. Native LangChain document loader (`PdfmuxLoader`); built for RAG pipelines that can't tolerate silent extraction failures. ![GitHub Repo stars](https://img.shields.io/github/stars/NameetP/pdfmux?style=social)
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft): Self-hostable AI workstation built with LangChain.js, LangGraph and Deep Agents; cited answers over PDFs, web pages, YouTube, Notion, Google Drive, Gmail and Slack, plus sub-agents, skills and MCP tools. ![GitHub Repo stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc): Open-source PDF and scan parser on a vision model you choose (Claude, OpenAI or local via Ollama/vLLM); Markdown, tables and schema extraction with the page and box for every value. LangChain document loader (`langchain-readanydoc`, `ReadAnyDocLoader`). ![GitHub Repo stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=social)
 
 ### Other / Chatbots
 
