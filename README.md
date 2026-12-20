@@ -202,6 +202,7 @@ List of non-official ports of LangChain to other languages.
 - [BYO Knowledge Graph](https://github.com/prof-frink-lab/slangchain)
 - [Large Language Models Course](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) ![GitHub Repo stars](https://img.shields.io/github/stars/peremartra/Large-Language-Model-Notebooks-Course?style=social)
 - [Learn LangChain (JS)](https://github.com/iparesh18/Learn-LangChain) – A structured, example-driven LangChain JS learning repository covering prompts, chains, tools, embeddings, RAG, agents, Puppeteer scraping, and LangGraph-based multi-agent workflows.
+- [One speech call per LangChain answer](https://github.com/voicehue/voicehue/blob/main/examples/tts-migration-langchain/one-call/one-call.ipynb) – An offline notebook for batching streamed assistant messages, skipping tool calls and testing HTTP 429 with a mock transport.
 
 
 ### Videos Playlists
