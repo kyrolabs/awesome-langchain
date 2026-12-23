@@ -87,6 +87,7 @@ List of non-official ports of LangChain to other languages.
 
 ### Agents
 
+- [traxy](https://github.com/traxy-ai/traxy-plugin): AI GTM engine for B2B teams with an OAuth remote MCP server (`https://api.traxy.ai/api/v1/mcp`) and CLI to find B2B leads, run ICP prospecting MCP workflows, and manage LinkedIn and email outbound. ![GitHub Repo stars](https://img.shields.io/github/stars/traxy-ai/traxy-plugin?style=social)
 - [Private GPT](https://github.com/zylon-ai/private-gpt): Interact privately with your documents using the power of GPT, 100% privately, no data leaks ![GitHub Repo stars](https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social)
 - [Colossal-AI](https://github.com/hpcaitech/ColossalAI): LLM training and inference system whose ColossalChat application implements LLM with RLHF ![GitHub Repo stars](https://img.shields.io/github/stars/hpcaitech/ColossalAI?style=social)
 - [CrewAI](https://github.com/crewAIInc/crewAI): Cutting-edge framework for orchestrating role-playing, autonomous AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=social)
