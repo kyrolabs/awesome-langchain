@@ -84,6 +84,7 @@ List of non-official ports of LangChain to other languages.
 - [Tenuo](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
 - [LangChain Agent Skills](https://github.com/soba-labs/langchain-agent-skills): Agent skills that teach AI coding assistants (Claude Code, Codex, Cursor) to build, test and deploy LangChain, LangGraph, LangSmith and Deep Agents projects ![GitHub Repo stars](https://img.shields.io/github/stars/soba-labs/langchain-agent-skills?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted memory and document search server for agents, with LangChain retrievers for Python and LangChain.js. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
+- [langchain-nestdaddy](https://github.com/nestdaddy-ai/langchain-nestdaddy): Web and news search tools for LangChain agents, backed by NestDaddy's own index ![GitHub Repo stars](https://img.shields.io/github/stars/nestdaddy-ai/langchain-nestdaddy?style=social)
 
 ### Agents
 
