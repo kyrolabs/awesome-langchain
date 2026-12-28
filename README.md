@@ -85,6 +85,7 @@ List of non-official ports of LangChain to other languages.
 - [LangChain Agent Skills](https://github.com/soba-labs/langchain-agent-skills): Agent skills that teach AI coding assistants (Claude Code, Codex, Cursor) to build, test and deploy LangChain, LangGraph, LangSmith and Deep Agents projects ![GitHub Repo stars](https://img.shields.io/github/stars/soba-labs/langchain-agent-skills?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted memory and document search server for agents, with LangChain retrievers for Python and LangChain.js. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
 - [traceroot](https://github.com/traceroot-ai/traceroot): Agent observability and improvement platform with LangChain and LangGraph tracing. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+- [Baar-Core](https://github.com/orvi2014/Baar-Core): Hard budget caps for LangChain and LangGraph agents, checked before each LLM call is sent, with a LangChain callback handler and chat model ![GitHub Repo stars](https://img.shields.io/github/stars/orvi2014/Baar-Core?style=social)
 
 ### Agents
 
